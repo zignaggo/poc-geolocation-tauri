@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">poc-geo-tauri</string>
+    <string name="main_activity_title">poc-geo-tauri</string>
+</resources>
